@@ -53,6 +53,17 @@ Then click the "No Device Selected" button and click the obvious keychain device
 ## Step 2
 Its going to ask to connect to the serial port, it should show up in the list, and then click connect.
 
+<img width="671" height="569" alt="image" src="https://github.com/user-attachments/assets/fec88eb0-8197-437f-9910-ecee101a61e9" />
+
+Then choose the serial port connected to the JTAG/DEBUG
+
+<img width="467" height="463" alt="image" src="https://github.com/user-attachments/assets/e32f1ed1-118c-4e6b-ae6c-67884570efbd" />
+
+
+Then wait for it to show up in the scan list.  If it doesnt unplug your board, press reset, wait 5s, reload your web browser and plug it back in.
+
+<img width="509" height="420" alt="image" src="https://github.com/user-attachments/assets/2a6c65d4-e67e-431d-9eb8-2eb298d7dc86" />
+
 
 
 # My first design
@@ -78,5 +89,16 @@ Now press the reset button and watch it work!
 
 # Problems?
 
-File and [issue with us](https://github.com/Spotpear-Scratch/spotpear-scratch.github.io/issues/new)
+## Sometimes the web browser cant see the device
+
+If it doesnt unplug your board, press reset, wait 5s, reload your web browser and plug it back in.
+
+## Sometimes the scratch program has crashed or bugged out the device
+
+Press the two top buttons, keep them pressed, then press and release just the reset button.  Now the program has been wiped away and it should start up normally.
+
+
+
+## Still having problems...
+email me or file and [issue with us](https://github.com/Spotpear-Scratch/spotpear-scratch.github.io/issues/new)
 
