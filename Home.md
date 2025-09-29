@@ -35,7 +35,20 @@ The OpenBlocks Scratch UI is specially tailored for the Spotpear C3 MiniTV Keych
 
 Android and iPAD probably wont be able to see the device to program it, you will need Windows PC.  I didnt try MacOS but if someone with a machine can let me know it would be nice.
 
-Basically you will need a USB Micro-C connector cable to charge and program the device.  Once you plug it in it will show up as a serial port which the most modern web browsers can talk to and this is how we send the program to the device.  The OpenBlocks Scratch editor has an "UPLOAD" button that automatically loads in the program.
+Basically you will need a USB 2.0 Micro-B connector cable to charge and program the device.  Once you plug it in it will show up as a serial port which the most modern web browsers can talk to and this is how we send the program to the device.  The OpenBlocks Scratch editor has an "UPLOAD" button that automatically loads in the program.
+
+<img width="162" height="116" alt="image" src="https://github.com/user-attachments/assets/de8c54ff-bfbf-4021-b063-2b1aad3f7456" />
+
+Here are all the types of cables for USB courtesy of https://www.szapphone.com/blog/usb-connector-types-guide/
+<img width="1000" height="580" alt="image" src="https://github.com/user-attachments/assets/2b3d06ac-b641-49a4-9086-1c5f848bd79a" />
+
+
+They shouldnt be more than a few 100 yen from Amazon.
+* USB2/3 Type-A to USB Micro-B ( HERE> https://www.amazon.co.jp/dp/B005C8RW1A/ref=twister_B005D5YJ9U )
+
+* USB3 Type-C to USB 2.0 Micro-B ( HERE> https://www.amazon.co.jp/-/en/Transfer-Compatible-Smartphones-Humidifiers-Panasonic/dp/B0F5GK5168 )
+
+
 
 # My Spotpear C3 Keychain wont show up
 
@@ -88,6 +101,15 @@ Now press the reset button and watch it work!
 
 
 # Problems?
+
+## What OS / computer can i use this with?
+
+The website should work with anything that has USB but we found ...
+* Android often didnt work
+* iPAD we didnt try
+* MacOS we didnt have access to it
+* Linux worked but you have to give the user dialup/dialout/uart permissions
+
 
 ## Sometimes the web browser cant see the device
 
