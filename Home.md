@@ -4,7 +4,7 @@
 ![Ready to Use](https://img.shields.io/badge/Ready%20to%20Use-✔️-brightgreen)
 
 We have updated all tooling now and you may use this website as you like.
-From time to time we may update the devices operating system, and the OpenBlocks to speed it up or add more features.  You can see the section on "Updating Spotpear firmware".
+From time to time we may update the devices operating system, and the OpenBlocks to speed it up or add more features.  You can see the section on "Updating Spotpear internal software".
 
 
 # Introduction
@@ -128,6 +128,15 @@ If it doesnt unplug your board, press reset, wait 5s, reload your web browser an
 
 Press the two top buttons, keep them pressed, then press and release just the reset button.  Now the program has been wiped away and it should start up normally.
 
+
+# Updating Spotpear internal software
+The Spotpear runs a hand crafted version of MicroPython that allows for python programming.  We sometimes update this internal software (firmware) to fix bugs or change functionality.  Here is how you can re-program any ESP32-C3 MiniTV device.
+
+1. Plug in the device
+2. Open the spotpear openblocks page and connect the device as described
+3. Click the "Firmware Button" on the right and wait for it to finish
+
+<img width="1547" height="182" alt="image" src="https://github.com/user-attachments/assets/ff8e7fc7-e8a5-493f-87dc-4a6a044f1cc9" />
 
 
 ## Still having problems...
