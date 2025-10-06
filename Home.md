@@ -7,6 +7,7 @@ We have updated all tooling now and you may use this website as you like.
 From time to time we may update the devices operating system, and the OpenBlocks to speed it up or add more features.  You can see the section on "Updating Spotpear firmware".
 
 
+# Introduction
 
 🌟 What Is OpenBlocks Scratch?
 Imagine building your own video game or toy by snapping together colorful puzzle pieces. That’s what OpenBlocks Scratch lets you do! It’s a special kind of computer language made just for kids and beginners. Instead of typing tricky code, you drag and drop blocks that tell your toy what to do—like “move forward,” “make a sound,” or “change color.”
