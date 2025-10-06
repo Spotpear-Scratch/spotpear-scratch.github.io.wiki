@@ -105,10 +105,11 @@ Now press the reset button and watch it work!
 ## What OS / computer can i use this with?
 
 The website should work with anything that has USB but we found ...
-* Android often didnt work
-* iPAD we didnt try
-* MacOS we didnt have access to it
-* Linux worked but you have to give the user dialup/dialout/uart permissions
+* Windows 10/11 with Google Chrome works, as does a more modern Microsoft EDGE; other browsers may work
+* MacOS 10.11 or later with Google Chrome, or a very new Safari will work
+* Linux based OS worked but you have to give the user dialup/dialout/uart permissions
+* Android often didnt work; it depends on the maker/model
+* iPAD we are checking now; currently doesnt work
 
 
 ## Sometimes the web browser cant see the device
