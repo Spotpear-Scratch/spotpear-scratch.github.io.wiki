@@ -1,9 +1,11 @@
 # Welcome to the Spotpear C3 Keychain Scratch programming wiki!
 
 
-🚧🚧🚧 **Under Construction** 🚧🚧🚧
+![Ready to Use](https://img.shields.io/badge/Ready%20to%20Use-✔️-brightgreen)
 
-Folks I am still putting this together so a few things are missing but over this week it will all be uploaded.
+We have updated all tooling now and you may use this website as you like.
+From time to time we may update the devices operating system, and the OpenBlocks to speed it up or add more features.  You can see the section on "Updating Spotpear firmware".
+
 
 
 🌟 What Is OpenBlocks Scratch?
@@ -39,8 +41,6 @@ Basically you will need a USB 2.0 Micro-B connector cable to charge and program 
 
 <img width="162" height="116" alt="image" src="https://github.com/user-attachments/assets/de8c54ff-bfbf-4021-b063-2b1aad3f7456" />
 
-Here are all the types of cables for USB courtesy of https://www.szapphone.com/blog/usb-connector-types-guide/
-<img width="1000" height="580" alt="image" src="https://github.com/user-attachments/assets/2b3d06ac-b641-49a4-9086-1c5f848bd79a" />
 
 
 They shouldnt be more than a few 100 yen from Amazon.
@@ -49,10 +49,11 @@ They shouldnt be more than a few 100 yen from Amazon.
 * USB3 Type-C to USB 2.0 Micro-B ( HERE> https://www.amazon.co.jp/-/en/Transfer-Compatible-Smartphones-Humidifiers-Panasonic/dp/B0F5GK5168 )
 
 
+### NOTE: USB CABLE TYPES
+Here are all the types of cables for USB courtesy of https://www.szapphone.com/blog/usb-connector-types-guide/
+<img width="1000" height="580" alt="image" src="https://github.com/user-attachments/assets/2b3d06ac-b641-49a4-9086-1c5f848bd79a" />
 
-# My Spotpear C3 Keychain wont show up
 
-Power on the spotpear device, press the top two buttons and whilst holding them both down press the reset button.  This wipes any program that might have been uploaded and puts it back to an idle state.
 
 # Opening the editor
 
@@ -74,6 +75,7 @@ Then choose the serial port connected to the JTAG/DEBUG
 
 
 Then wait for it to show up in the scan list.  If it doesnt unplug your board, press reset, wait 5s, reload your web browser and plug it back in.
+If it doesnt see the troubleshooting at the end of this document.
 
 <img width="509" height="420" alt="image" src="https://github.com/user-attachments/assets/2a6c65d4-e67e-431d-9eb8-2eb298d7dc86" />
 
@@ -112,7 +114,12 @@ The website should work with anything that has USB but we found ...
 * iPAD we are checking now; currently doesnt work
 
 
-## Sometimes the web browser cant see the device
+## My Spotpear C3 Keychain wont show up in the browser selection window
+
+Sometimes the web browser cant see the device.
+
+Plug in the spotpear device, press the top two buttons and whilst holding them both down press the reset button.  This wipes any program that might have been uploaded and puts it back to an idle state.
+
 
 If it doesnt unplug your board, press reset, wait 5s, reload your web browser and plug it back in.
 
