@@ -6,6 +6,11 @@ You can connect to the board using the SpotPear OpenBlocks page, and then unlock
 
 <img width="495" height="278" alt="{FF437BC9-CB8A-4A79-9A86-15A3722515B2}" src="https://github.com/user-attachments/assets/c47ef58c-0401-414a-a965-c5450aa8dcb7" />
 
+A better editor is Viper online editor which you can use here https://viper-ide.org/.  You can simply connect to it over usb and start typing code and run those files on the board directly!
+
+<img width="1094" height="600" alt="image" src="https://github.com/user-attachments/assets/9af286e5-b872-4db0-b19f-fc6a3b315230" />
+
+
 You can also use any serial terminal program, some examples are [TeraTerm](https://teratermproject.github.io/index-en.html) and so on.
 Set it to use 115200, 8, N, 1 and then you can connect and just start typing your code.
 
